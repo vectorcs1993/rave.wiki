@@ -1,4 +1,4 @@
-[[Процесс|https://github.com/vectorcs1993/rave/projects/1#card-44187800]]
+![Дрон](https://github.com/vectorcs1993/rave/blob/master/sprites/droid.png)
 
 Оборудование (основное, выход из строя любого из нижеперечисленного оборудования влечет непредвиденные
 последствия):
