@@ -1,4 +1,5 @@
 ## Объект-склад
+![](https://github.com/vectorcs1993/rave/blob/master/sprites/storage_steel_box.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/storage_wood_box.png)
 * **Наименование общее:** "Контейнер".
 * **Различия по материалу:** сталь, древесина.
 * **Функции:** добавление, удаление предметов, вычисление текущей и остаточной заполненности предметами.
