@@ -9,6 +9,7 @@
 <int> capacity - максимальная вместимость, <IntList> permission - разрешения для хранения предметов, содержит в себе список id разрешенных для 
 хранения предмета.
 
+### Класс Storage
     class Storage extends Wall {
        ItemList items = new ItemList();
        int capacity;
