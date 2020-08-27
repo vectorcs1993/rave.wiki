@@ -1,6 +1,6 @@
 ## Объекты мира
 
-![](https://github.com/vectorcs1993/rave/blob/master/sprites/station_charge.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/station_repair.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/fabrica.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/block_steel.png)
+![](https://github.com/vectorcs1993/rave/blob/master/sprites/station_charge.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/station_repair.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/fabrica.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/block_steel.png) ![](https://github.com/vectorcs1993/rave/blob/master/sprites/drill.png)
 
 Объекты подразделяются на следующие виды: рукотворные (объекты которые возможно построить), генерируемые (объекты создающиеся в следствие алгоритма генерации и являются частью окружающего мира) и служебные (объект проект который является непосредственным звеном при строительстве новых сооружений).
 
